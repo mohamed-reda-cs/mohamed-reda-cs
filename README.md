@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:7C3AED&height=190&section=header&text=Mohamed%20Reda&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Mathematics%20%26%20Computer%20Science%20%C2%B7%20Kafrelsheikh%20University&descAlignY=56&descSize=16" width="100%" alt="Mohamed Reda" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:7C3AED&height=190&section=header&text=Mohamed%20Reda&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Mathematics%20and%20Computer%20Science%20%C2%B7%20Kafrelsheikh%20University&descAlignY=56&descSize=16" width="100%" alt="Mohamed Reda" />
 
 <a href="https://github.com/mohamed-reda-cs">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Mohamed+Reda+%F0%9F%91%8B;Computer+Science+student+from+Egypt;I+learn+by+building+small+projects;Python+%C2%B7+C%2B%2B+%C2%B7+JavaScript" alt="Typing SVG" />
