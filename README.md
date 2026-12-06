@@ -42,12 +42,16 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamed-reda-cs&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-reda-cs&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohamed-reda-cs&theme=github_dark" alt="Profile summary" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohamed-reda-cs&theme=github_dark" alt="Languages by repository" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mohamed-reda-cs&theme=github_dark" alt="Languages by commit" />
 
 <img height="165" src="https://streak-stats.demolab.com?user=mohamed-reda-cs&theme=tokyonight&hide_border=true" alt="Commit streak" />
 
 </div>
+
+<img src="https://ghchart.rshah.org/2F81F7/mohamed-reda-cs" width="100%" alt="Contribution chart" />
 
 ### 🚀 Featured work
 
